@@ -1,0 +1,12 @@
+# Liste d'actifs à ingérer (modifie librement)
+equities:
+  - AAPL
+  - MSFT
+  - SPY
+  - QQQ
+fx:
+  - EURUSD=X
+  - GBPUSD=X
+indexes:
+  - ^GSPC    # S&P 500
+  - ^NDX     # Nasdaq 100
